@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Room homepage</title>
+  </head>
+  <body>
+    <header class="header">
+      <button type="button" class="header-menu__open">
+        <img src="/images/icon-hamburger.svg" alt="Menu" />
+      </button>
+      <div class="header-logo"><img src="/images/logo.svg" alt="Room" /></div>
+      <nav class="header-nav">
+        <div class="header-nav-container">
+          <button type="button" class="header-menu__close">
+            <img src="/images/icon-close.svg" alt="Close menu" />
+          </button>
+          <ul class="header-nav-list">
+            <li class="header-nav-item"><a href="#">Home</a></li>
+            <li class="header-nav-item"><a href="#">Shop</a></li>
+            <li class="header-nav-item"><a href="#">About</a></li>
+            <li class="header-nav-item"><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main class="main">
+      <article class="article slider-container" data-carousel>
+        <!-- image-only reference container; buttons will anchor here -->
+        <div class="slider-stage">
+          <div class="media-slides" data-media-slides>
+            <div class="slide" data-active>
+              <section class="hero">
+                <picture
+                  ><source
+                    media="(min-width: 768px)"
+                    srcset="/images/desktop-image-hero-1.jpg" />
+                  <img src="/images/mobile-image-hero-1.jpg" alt="Hero Image"
+                /></picture>
+              </section>
+            </div>
+            <div class="slide">
+              <section class="hero">
+                <picture
+                  ><source
+                    media="(min-width: 768px)"
+                    srcset="/images/desktop-image-hero-2.jpg" />
+                  <img src="/images/mobile-image-hero-2.jpg" alt="Hero Image"
+                /></picture>
+              </section>
+            </div>
+            <div class="slide">
+              <section class="hero">
+                <picture
+                  ><source
+                    media="(min-width: 768px)"
+                    srcset="/images/desktop-image-hero-3.jpg" />
+                  <img src="/images/mobile-image-hero-3.jpg" alt="Hero Image"
+                /></picture>
+              </section>
+            </div>
+          </div>
+
+          <div class="content-controls">
+            <button
+              class="content-button"
+              aria-label="Previous Slide"
+              data-slider-button="prev"
+            >
+              <img src="/images/icon-angle-left.svg" alt="Previous" />
+            </button>
+            <button
+              class="content-button"
+              aria-label="Next Slide"
+              data-slider-button="next"
+            >
+              <img src="/images/icon-angle-right.svg" alt="Next" />
+            </button>
+          </div>
+        </div>
+
+        <!-- separate text slides so the controls don’t have to watch them -->
+        <div class="text-slides" data-text-slides>
+          <div class="slide" data-active>
+            <section class="content">
+              <h1 class="content-title">
+                Discover innovative ways to decorate
+              </h1>
+              <p class="content-description">
+                We provide unmatched quality, comfort, and style for property
+                owners across the country. Our experts combine form and function
+                in bringing your vision to life. Create a room in your own style
+                with our collection and make your property a reflection of you
+                and what you love.
+              </p>
+              <a class="content-link-container">
+                <span href="#" class="content-link-text">Shop now</span>
+                <img
+                  src="/images/icon-arrow.svg"
+                  class="content-link-img"
+                  alt="arrow"
+                />
+              </a>
+            </section>
+          </div>
+          <div class="slide">
+            <section class="content">
+              <h1 class="content-title">
+                We are available all across the globe
+              </h1>
+              <p class="content-description">
+                With stores all over the world, it's easy for you to find
+                furniture for your home or place of business. Locally, we’re in
+                most major cities throughout the country. Find the branch
+                nearest you using our store locator. Any questions? Don't
+                hesitate to contact us today.
+              </p>
+              <a class="content-link-container">
+                <span href="#" class="content-link-text">Shop now</span>
+                <img
+                  src="/images/icon-arrow.svg"
+                  class="content-link-img"
+                  alt="arrow"
+                />
+              </a>
+            </section>
+          </div>
+          <div class="slide">
+            <section class="content">
+              <h1 class="content-title">
+                Manufactured with the best materials
+              </h1>
+              <p class="content-description">
+                Our modern furniture store provide a high level of quality. Our
+                company has invested in advanced technology to ensure that every
+                product is made as perfect and as consistent as possible. With
+                three decades of experience in this industry, we understand what
+                customers want for their home and office.
+              </p>
+              <a class="content-link-container">
+                <span href="#" class="content-link-text">Shop now</span>
+                <img
+                  src="/images/icon-arrow.svg"
+                  class="content-link-img"
+                  alt="arrow"
+                />
+              </a>
+            </section>
+          </div>
+        </div>
+      </article>
+
+      <section class="about">
+        <div class="about-image">
+          <img src="/images/image-about-dark.jpg" alt="About our furniture" />
+        </div>
+        <div class="about-content">
+          <h2 class="about-title">About our furniture</h2>
+          <p class="about-description">
+            Our multifunctional collection blends design and function to suit
+            your individual taste. Make each room unique, or pick a cohesive
+            theme that best express your interests and what inspires you. Find
+            the furniture pieces you need, from traditional to contemporary
+            styles or anything in between. Product specialists are available to
+            help you create your dream space.
+          </p>
+        </div>
+        <div class="about-image">
+          <img src="/images/image-about-light.jpg" alt="About our furniture" />
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
